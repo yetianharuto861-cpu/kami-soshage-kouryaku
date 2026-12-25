@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yetianharuto861-cpu.github.io/kami-soshage-kouryaku/sitemap.xml
